@@ -1,5 +1,5 @@
 
-%%file "mymodule.py"
+#file "mymodule.py"
 class Exercises:
     def __init__(self):
         pass
