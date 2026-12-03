@@ -23,7 +23,7 @@
 ### Wednesday : 10:00 - 13:00; 14:00 - 18:00
   - python scripts
   - classes
-  - exercisec
+  - exercises
 
 ### Thursday : 10:00 - 13:00; 14:00 - 18:00
   - pandas
