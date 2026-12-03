@@ -23,9 +23,9 @@
 ### Wednesday : 10:00 - 13:00; 14:00 - 18:00
   - python scripts
   - classes
-  - exercisec
+  - exercises
 
-### Wednesday : 10:00 - 13:00; 14:00 - 18:00
+### Thursday : 10:00 - 13:00; 14:00 - 18:00
   - pandas
   - live coding example
   - exercises
