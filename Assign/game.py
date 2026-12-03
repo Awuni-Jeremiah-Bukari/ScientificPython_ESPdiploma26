@@ -127,6 +127,6 @@ if __name__ == "__main__":
     print(f"Field shape: {game.N} x {game.M}")
 
     game.show(block=False)
-    game.run(20)
+    game.run(30)
     game.show(filename="gameoflife-generation-20.png", block=False)
     game.animate(nsteps=20, interval=200)
